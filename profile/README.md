@@ -1,8 +1,8 @@
 # Legacy of Moundain
 
-Main objective is to blow all Mondain's Legacy freeshards out of the water by:
+Main objective is to setup new standards for Mondain's Legacy freeshards by:
 
-- Being the first open-source Ultima Online freeshard.
+- Being an open-source Ultima Online freeshard that everybody can inspect and improve.
 - Share efforts to improve server emulation with ModernUO.
 - Emulate publish 43 before the influence of Mythic and Broadsword.
 - All forks contain adjustments to support the original client with version 5.0.9.1.
